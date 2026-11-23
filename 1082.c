@@ -3,7 +3,7 @@ Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : Felipe Silva Mantuani
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1082
-Data        : 01/09/2026
+Data        : 22/11/2026
 Objetivo    : Verificar os componentes conexos
 Dificuldade : Tive dificuldades no DFS
 Uso de IA   : Usei IA para me auxiliar no DFS
