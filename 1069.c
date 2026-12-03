@@ -50,11 +50,11 @@ int main(){
         char diamantes[1005];
         int qtd = 0; //quantidade de diamantes encontrados
         fgets(diamantes, sizeof(diamantes), stdin);
-        for(int i = 0; diamantes[i]!='\0' && diamantes[i]!='\n'; i++){
-            if(diamantes[i] == '<'){
+        for(int j = 0; diamantes[j]!='\0' && diamantes[j]!='\n'; j++){
+            if(diamantes[j] == '<'){
                 push(topo, '<');
             }
-            else if(diamantes[i] == '>'){
+            else if(diamantes[j] == '>'){
                 if(pop(topo)){
                     qtd++;
                 }
