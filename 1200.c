@@ -1,3 +1,14 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Felipe Silva Mantuani
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1200
+Data        : 03/12/2026
+Objetivo    : Adicionar na arvore binaria, percorrer e apresentar posfixa, infixa e prefixa
+Dificuldade : Fácil
+Uso de IA   : Não usei IA
+-------------------------------------------------------------------------- */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
