@@ -1,3 +1,14 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Felipe Silva Mantuani
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1076
+Data        : 04/12/2026
+Objetivo    : Contar quantos passos no labirinto, usando grafos
+Dificuldade : Tive dificuldades para entender o que se pedia no exercicio
+Uso de IA   : utilizei IA para me ajudar a entender o exercicio
+-------------------------------------------------------------------------- */
+
 #include <stdio.h>
 
 int dfs(int atual, int v, int m[v][v], int visitado[v]){
